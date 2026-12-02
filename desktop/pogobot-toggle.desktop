@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Pogo Bot (On/Off)
+Comment=Toggle the bouncing pogo robot in the bottom-right corner
+Exec=/home/dylaw2k1/.local/share/pogobot/toggle.sh
+Icon=input-gaming
+Categories=Utility;
+Terminal=false
+NoDisplay=true

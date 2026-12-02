@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Pogo Bot
+Comment=Turn the pogo robot on or off, pick a corner, or let him roam
+Exec=python3 /home/dylaw2k1/.local/share/pogobot/pogobot-gui.py
+Icon=/home/dylaw2k1/.local/share/pogobot/gir.png
+Categories=Utility;
+Terminal=false
